@@ -1,0 +1,7 @@
+k=True)
+
+FRAME_W = 640
+FRAME_H = 360
+
+
+TTC_BRAKE_THRESHOLD = 1.2
